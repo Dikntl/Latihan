@@ -1,0 +1,47 @@
+/* Kolom jawaban */
+.answer-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.answer-box input {
+  flex: 1 1 160px;
+  min-width: 0;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.answer-box input:focus {
+  outline: none;
+  border-color: dodgerblue;
+}
+
+.answer-box button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: dodgerblue;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Ukuran hasil mengikuti ukuran teks normal di halaman */
+.hasil {
+  margin: 8px 0 0;
+  font-size: inherit;
+  font-weight: bold;
+}
+
+.hasil.benar {
+  color: green;
+}
+
+.hasil.salah {
+  color: red;
+}
